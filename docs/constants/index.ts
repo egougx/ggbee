@@ -1,5 +1,13 @@
 export const meun: any = [
     {
+        text: 'AI 学习',
+        items: [
+            { text: '前置知识了解', link: '/ai-related/fundamentals' },
+            { text: 'Agent 基础', link: '/ai-related/todo' },
+            { text: 'UI Agent', link: '/ai-related/todo' },
+        ]
+    },
+    {
         text: '前端基础',
         items: [
             { text: 'HTML/CSS', link: '/1-fe-foundation/html-css' },
